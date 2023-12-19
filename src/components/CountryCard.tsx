@@ -14,3 +14,4 @@ export function CountryCard({ country }: { country: Country }) {
     </Link>
   );
 }
+
