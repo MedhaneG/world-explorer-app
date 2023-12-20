@@ -43,3 +43,5 @@ export function HomePage() {
 
 
 // Skeleton
+
+// Count display
