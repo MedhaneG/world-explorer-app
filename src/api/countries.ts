@@ -36,3 +36,4 @@ export async function getByRegion(region: string): Promise<Country[]> {
   const { data } = await axios.get(`${BASE}/region/${region}?fields=name,flags,population,region,capital,cca3`);
   return data;
 }
+
