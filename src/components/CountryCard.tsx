@@ -15,3 +15,5 @@ export function CountryCard({ country }: { country: Country }) {
   );
 }
 
+
+// Lazy load
